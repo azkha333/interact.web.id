@@ -1,0 +1,16 @@
+
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', sans-serif; }
+body { background:#050505; color:white; height:100vh; overflow:hidden; }
+.start { position: fixed; inset:0; display:flex; align-items:center; justify-content:center; }
+button { padding:20px 50px; font-size:22px; border-radius:50px; border:none; cursor:pointer; background:white; color:black; transition:0.3s; }
+button:hover { transform:scale(1.05); box-shadow:0 0 30px rgba(255,255,255,0.4); }
+.screen { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; opacity:0; pointer-events:none; transition:opacity 1.2s ease; text-align:center; padding:0 10px; }
+.screen.show { opacity:1; pointer-events:auto; }
+.screen h1 { font-size:12vw; letter-spacing:4px; color:#ff6ec7; text-shadow:0 0 10px #ff6ec7, 0 0 20px #ff6ec7, 0 0 30px #ff6ec7; }
+.screen p { font-size:5vw; opacity:0.7; margin-top:15px; }
+@keyframes pulse { 0%,100% { transform:scale(1); } 50% { transform:scale(1.08); } }
+.emoji { position:absolute; font-size:8vw; opacity:0.7; animation:float linear forwards; }
+@keyframes float { from { transform:translateY(110vh); } to { transform:translateY(-10vh); } }
+@media (max-width:480px) { button { padding:18px 40px; font-size:20px; } .screen h1 { font-size:14vw; } .screen p { font-size:6vw; } }
+```
+---
